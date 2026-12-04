@@ -91,7 +91,7 @@ const FavouriteBrands = ({ brands = [] }) => {
                 {/* Image */}
                 <div className="h-24 md:h-28 mb-3 flex items-center justify-center">
                   <img
-                    src={`http://localhost:5000${item.image}`}
+                    src={`https://ecommerce-zjca.onrender.com${item.image}`}
                     alt={item.name}
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
                   />

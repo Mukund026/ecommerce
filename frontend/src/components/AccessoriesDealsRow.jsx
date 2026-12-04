@@ -74,7 +74,7 @@ const AccessoriesDealsRow = ({ products = [], title = "Accessories Deals" }) => 
                     src={
                       item.image?.startsWith('http')
                         ? item.image
-                        : `http://localhost:5000${item.image}`
+                        : `https://ecommerce-zjca.onrender.com${item.image}`
                     }
                     alt={item.name}
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"

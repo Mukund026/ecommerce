@@ -55,7 +55,7 @@ const AccessoriesPage = () => {
               <div className="bg-white rounded-lg shadow-md p-4 hover:shadow-xl transition-shadow h-full">
                 <div className="h-48 flex items-center justify-center mb-4">
                   <img
-                    src={`http://localhost:5000${product.image}`}
+                    src={`https://ecommerce-zjca.onrender.com${product.image}`}
                     alt={product.name}
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
                   />

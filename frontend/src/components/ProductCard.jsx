@@ -15,7 +15,7 @@ const ProductCard = ({ product }) => {
     if (typeof img === 'string' && img.startsWith('http')) return img;
     // Relative paths starting with / are served by the frontend (e.g. placeholder)
     if (typeof img === 'string' && img.startsWith('/')) return img;
-    return `http://localhost:5000${img}`;
+    return `https://ecommerce-zjca.onrender.com${img}`;
   };
 
 // Use /books/ route for books, otherwise use /product/

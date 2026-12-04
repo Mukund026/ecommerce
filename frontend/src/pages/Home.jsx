@@ -16,7 +16,7 @@ const Home = () => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const baseUrl = 'http://localhost:5000/api/products';
+        const baseUrl = 'https://ecommerce-zjca.onrender.com/api/products';
         
         const [bestsellerRes, fruitsRes, snacksRes, houseRes] = await Promise.all([
           fetch(`${baseUrl}/bestsellers`).catch(() => ({ json: () => ({ data: [] }) })),
