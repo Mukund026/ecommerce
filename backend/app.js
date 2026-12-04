@@ -20,15 +20,15 @@ app.use(
 
 app.use(
   cors({
-    origin: ["http://localhost:5173", "http://localhost:5000"],
+    origin: [
+      "http://localhost:5173",
+      "http://localhost:5000",
+      "https://ecommerce-1qgg.vercel.app"
+    ],
     credentials: true,
-  }),
+  })
 );
 
-app.use((req, res, next) => {
-  res.setHeader("Access-Control-Allow-Origin", "*");
-  next();
-});
 
 // Static images
 
