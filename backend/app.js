@@ -12,6 +12,13 @@ const smartphoneRoutes = require("./routes/smartphoneRoutes");
 
 const app = express();
 
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Ecommerce Backend is running successfully!"
+  });
+});
+
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: "cross-origin" },
@@ -31,13 +38,6 @@ app.use(
 
 
 // Static images
-
-app.use(
-  "/accessoriesimages",
-  express.static(path.join(__dirname, "accessoriesimages")),
-);
-
-// ✅ Static images
 app.use(
   "/accessoriesimages",
   express.static(path.join(__dirname, "accessoriesimages")),
